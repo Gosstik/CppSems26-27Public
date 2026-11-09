@@ -3,12 +3,6 @@
 #ifndef COMMON_HPP
 #define COMMON_HPP
 
-struct S {
-    int Foo() {
-        return val;
-    }
-
-    int val{};
-};
+int Common() { return 10; }
 
 #endif //COMMON_HPP

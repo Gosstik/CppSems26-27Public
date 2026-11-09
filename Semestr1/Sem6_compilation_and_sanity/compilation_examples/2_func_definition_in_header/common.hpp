@@ -2,4 +2,4 @@
 
 // int Common();
 
-int Common() { return 10; }
+/*inline*/ int Common() { return 10; }

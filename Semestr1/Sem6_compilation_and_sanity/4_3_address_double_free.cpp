@@ -3,7 +3,7 @@
 int main() {
     int* a = new int(1);
     delete a;
-    // delete a;
+    delete a;
 
     a = nullptr;
     delete a;
