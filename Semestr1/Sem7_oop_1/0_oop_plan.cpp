@@ -2,6 +2,10 @@
 
 // OOP - Object Oriented Programming
 
+// 1. Incapsulation
+// 2. Polymorphism
+// 3. Inheritance
+
 // Type - class/struct
 // Class data - fields
 // Custom operations - methods
