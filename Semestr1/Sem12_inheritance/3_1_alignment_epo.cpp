@@ -17,15 +17,15 @@ static_assert(sizeof(Flip2) == 24);
 
 ////////////////////////////////////////////////////////////////////////////////
 
-struct Base {
+struct IBase {
     int a;
 };
 
-struct Derived : Base {
+struct Derived : IBase {
     int b;
 };
 
-static_assert(sizeof(Base) == 4);
+static_assert(sizeof(IBase) == 4);
 static_assert(sizeof(Derived) == 8);
 
 ////////////////////////////////////////////////////////////////////////////////

@@ -18,6 +18,10 @@ struct Son : Mom, Granny {};
 
 int main() {
     Son s;
+    Mom& m = s;
+    m.Foo();
+
+    Granny& g = s;                     // !!! CE
     s.Granny::Foo();                   // !!! CE
     std::cout << s.Granny::g << '\n';  // !!! CE
 }
