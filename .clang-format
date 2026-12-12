@@ -31,7 +31,8 @@ BreakInheritanceList: BeforeColon
 # BreakInheritanceList: BeforeComma # functional programming
 AlignEscapedNewlines: Left
 
-AlignAfterOpenBracket: AlwaysBreak
+# AlignAfterOpenBracket: AlwaysBreak
+AlignAfterOpenBracket: BlockIndent # move closing ) of function to next line
 
 # AlignTrailingComments: false
 
