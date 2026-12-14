@@ -14,10 +14,12 @@ void Foo() {
     std::cout << "Foo\n";
 }
 
-// OK,
+// OK
 template <typename... Args1, typename... Args2>
 void Bar() {
-    std::cout << "Bar\n";
+    // sizeof...(Args2) always = 0
+    std::cout << "Bar: sizeof...(Args1)=" << sizeof...(Args1)
+              << ", sizeof...(Args2)=" << sizeof...(Args2) << '\n';
 }
 
 // OK, that function can be called only if you specify all Args manually
@@ -29,6 +31,9 @@ void Baz(Args... vals, T t) {
 
 int main() {
     // Foo<int>();
+
     Bar<int>();
+
+    // Baz(1, 2.0);  // CE
     Baz<int>(1, 2.0);
 }

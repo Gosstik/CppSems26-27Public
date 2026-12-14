@@ -3,6 +3,8 @@
 #include "0_helpers.hpp"
 #include "1_is_same.hpp"
 
+// std::conditional comparing to ?: gives us shout-circuiting
+
 template <bool B, typename T, typename F>
 struct ConditionalSimple {
     using type = F;  // NOLINT
